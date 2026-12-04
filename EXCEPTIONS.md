@@ -11,3 +11,12 @@ Model used for the remaining surahs, derived from 002: level = master level + ga
 - **110 An-Nasr** - the live files are a natural-silence cut from the official radio master, not from an mp3quran copy. An earlier report said the radio drops words in this surah; the four live files were transcribed on 4 Dec and all three ayat read complete ("إذا جاء نصر الله والفتح", "ورأيت الناس يدخلون في دين الله أفواجا", "فسبح بحمد ربك واستغفره إنه كان توابا"). Left as is deliberately: no missing words showed up in the bytes. 128k level -19.0 LUFS, true peak -4.9 dBTP.
 
 - **006 Al-An'am** - 128k: -19.5 LUFS, true peak -1.2 dBTP. 64k: -19.9 LUFS, true peak -2.1 dBTP. Peak-bound: started at -20.3 LUFS with a true peak of -1.9 dBTP, so -19.0 needed +1.8 dB, which would have put the peak near -0.1. The peak ceiling allows about +1.4; +1.3 was applied to keep a margin, landing 0.5 LU under target. Do not re-cut this surah to chase -19.0.
+
+## Accepted: uneven pause splits
+
+In these surahs a boundary sits near the start of its pause (about 0.1 s of silence before the cut, 0.9 s after) instead of at the midpoint. Nothing is clipped, no word is split, and the total pause is intact across the two files, so this is not audible. Left as cut on purpose; do not re-cut for this alone.
+
+- **081 At-Takwir**: 11 boundaries.
+- **084 Al-Inshiqaq**: 4 boundaries.
+- **088 Al-Ghashiyah**: 2 boundaries.
+- **106 Quraysh**: 1 boundary (106003, 0.83 s / 0.62 s).
