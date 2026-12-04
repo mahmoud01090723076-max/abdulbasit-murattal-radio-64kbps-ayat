@@ -58,3 +58,21 @@ The 64k repo is uniformly mp3 stereo 64 kbps at 44.1 kHz, and it carries no m4a 
 072 spans two radio parts: ayat 1-19 are on part 248 and ayat 20-28 on part 249. The two regions were measured separately and combined by duration-weighted energy, and a single gain of +3.95 dB was applied to all 29 files. The surah measures -19.0 LUFS after the final encode.
 
 Consequence for anyone applying a per-part level table: 072 was not normalised per part. Its 249-side files do not carry a part-249 figure, and giving either half its own part gain would break the surah's single-gain consistency and leave a step in the middle of the surah. Treat 072 as one unit.
+
+## 007156 and 007157 re-cut a second time (2026-12-04)
+
+The earlier join rebuild left this boundary about three seconds early, in continuous speech with no pause near it. Master part 221 recites ayah 156's last words "بآياتنا يؤمنون" at 1202.84-1206.80. The pause after them is 1207.23-1208.65, a broken run of four short silences (0.29, 0.27, 0.26, 0.21 s) with no gap over 0.3 s, so the merged-run rule gives a midpoint of 1207.94, and "الذين يتبعون الرسول" begins at 1209.26.
+
+The join now sits at 1207.94. 007156 is 51.27 s and ends on "يؤمنون"; 007157 is 108.15 s and opens on "الذين يتبعون". Both were re-cut from the master and the part's gain re-applied, then re-measured: 007156 -20.7 LUFS at 128k and -21.1 at 64k, 007157 -22.1 and -22.6, true peaks -6.5 dBTP or better, unchanged from before the repair. Neighbours 007155 and 007158 untouched.
+
+## Source repeats kept (2026-12-04)
+
+The sheikh repeats a phrase inside some long ayat. These repeats are in the official radio master, not an artefact of the cut, so they stay and are logged here so a listener does not report them as faults. Each was confirmed by reading the master at the file's own span, not by trusting a transcript.
+
+- **007157** (part 221): "الذين يجدونه مكتوبا عندهم في التوراة والإنجيل" at 1224.86-1229.44 and again 1233.56-1243.58.
+- **008070** (part 222): "أن يعلم الله في قلوبكم خيرا يؤتكم خيرا مما أخذ منكم" at 1501.09-1513.43 and again 1513.43-1527.77, the second pass opening on "أن".
+- **010024** (part 224): "مما يأكل الناس والأنعام" at 353.06-356.88 and again 359.32-364.18.
+- **010088** (part 224): "ربنا إنك آتيت فرعون وملأه زينة وأموالا في الحياة الدنيا" at 1609.95-1623.83 and again 1634.69-1639.37; "ربنا اطمس على أموالهم وشدد على قلوبهم" at 1644.51-1650.49 and again 1651.93-1659.67.
+- **010090** (part 224): "حتى إذا أدركه الغرق قال آمنت" at 1699.55-1702.11 and again 1704.17-1712.21.
+- **009120** (part 223): "ولا ينالون" at 2157.65-2161.65 and again from 2163.69.
+- **074031** (part 249): "ليستيقن الذين أوتوا الكتاب" at 603.55-608.69 and again 610.53-615.11; "ويزداد الذين آمنوا إيمانا" at 615.11-622.07 and again 622.07-630.13; "وليقول الذين في قلوبهم مرض" at 638.19-644.89 and again 646.61-652.89.
