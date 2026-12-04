@@ -20,3 +20,11 @@ In these surahs a boundary sits near the start of its pause (about 0.1 s of sile
 - **084 Al-Inshiqaq**: 4 boundaries.
 - **088 Al-Ghashiyah**: 2 boundaries.
 - **106 Quraysh**: 1 boundary (106003, 0.83 s / 0.62 s).
+
+## Station announcement inside a retained span
+
+- **007 Al-A'raf, file 007049 (re-cut 2026-12-04)**: master part 220 carries a station announcement at 807.0-809.0 s, continuous speech at -13.6 to -17.4 dB, unintelligible, containing no word of ayah 49. The earlier cut placed it at the head of 007049. 007048 now ends at 805.50 s, the midpoint of the real silence after ayah 48 (804.25-807.0 s), and 007049 begins at 809.30 s, just before ayah 49's first word "أهائلاء" at 809.82 s. The announcement is excluded from the mushaf; no ayah audio is lost and no word is split. 007049 is 25.45 s.
+
+## Joins rebuilt from the master (2026-12-04)
+
+Fifteen files of 007 were re-cut from the master at the pause midpoint after the word-end test showed a misaligned boundary: 007006, 007007, 007020, 007021, 007097, 007098, 007124, 007125, 007129, 007130, 007156, 007157, 007158, 007179, 007180. Three of them had a word of the ayah missing from the mushaf entirely (007021 "وقاسمهما", 007129 "تعملون", 007125 "قالوا"), and 007158 had lost "قل يا أيها الناس". All are restored. 007063|007064 was the only one of the eleven flagged joins that needed nothing.
