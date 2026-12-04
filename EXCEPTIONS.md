@@ -42,3 +42,19 @@ The master's three parts carry different source levels, so the surah is normalis
 Measured after the pass: 128k parts -18.9 / -18.9 / -19.0, whole surah -18.9 LUFS at -2.9 dBTP. 64k parts -18.9 / -19.0 / -18.9, whole surah -18.9 LUFS at -1.7 dBTP. No part is peak-bound.
 
 - **028 Al-Qasas, 028043** - truncated last ayah, re-cut 4 Dec from radio master part 236 (audioRef 11127358). The live file was 27.72 s with speech running to its edge and the transcript stopping at "يتذك"; 028044 opens at 28:44, so the tail of "لعلهم يتذكرون" was missing from the repo, not misplaced in the neighbour. Located in the master by matching the file's own internal 1.55 s pause (16.76-18.31 inside the file) to master silence 1641.23-1642.82, which puts the file start at 1624.47; the pause after 28:43 runs 1652.19-1653.90, so the new file ends at its midpoint, 1653.05. New file 28.58 s, 48 kHz, no gain change (-17.5 LUFS, -5.0 dBTP, identical to the old file). Transcript now 16 words against the ayah's 16.
+
+## Sample rates, 128k repo (logged 2026-12-04)
+
+Every file cut from the radio master is mp3 stereo 128 kbps at 48 kHz, the master's own rate, except three surahs encoded at 44.1 kHz:
+
+- **079 An-Naziat**, **080 Abasa**, **081 At-Takwir**: 44.1 kHz, 128 kbps, stereo.
+
+The masters for those three (part 250) are 48 kHz like the rest, so 44.1 kHz was a choice at encode time, not a property of the source. It is left as is deliberately. Re-encoding them to 48 kHz would add a second lossy generation for no audible gain, and 44.1 kHz 128 kbps is a standard, universally playable format. Do not "fix" the rate by re-encoding these files.
+
+The 64k repo is uniformly mp3 stereo 64 kbps at 44.1 kHz, and it carries no m4a files. A description of this project elsewhere mentions m4a/AAC; that does not match these repositories and no m4a should be introduced to match it.
+
+## 072 Al-Jinn: one gain across two masters (logged 2026-12-04)
+
+072 spans two radio parts: ayat 1-19 are on part 248 and ayat 20-28 on part 249. The two regions were measured separately and combined by duration-weighted energy, and a single gain of +3.95 dB was applied to all 29 files. The surah measures -19.0 LUFS after the final encode.
+
+Consequence for anyone applying a per-part level table: 072 was not normalised per part. Its 249-side files do not carry a part-249 figure, and giving either half its own part gain would break the surah's single-gain consistency and leave a step in the middle of the surah. Treat 072 as one unit.
