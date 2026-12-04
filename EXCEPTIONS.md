@@ -40,3 +40,5 @@ The master's three parts carry different source levels, so the surah is normalis
 | 221 | 117-206 | +1.5 dB | +1.9 dB |
 
 Measured after the pass: 128k parts -18.9 / -18.9 / -19.0, whole surah -18.9 LUFS at -2.9 dBTP. 64k parts -18.9 / -19.0 / -18.9, whole surah -18.9 LUFS at -1.7 dBTP. No part is peak-bound.
+
+- **028 Al-Qasas, 028043** - truncated last ayah, re-cut 4 Dec from radio master part 236 (audioRef 11127358). The live file was 27.72 s with speech running to its edge and the transcript stopping at "يتذك"; 028044 opens at 28:44, so the tail of "لعلهم يتذكرون" was missing from the repo, not misplaced in the neighbour. Located in the master by matching the file's own internal 1.55 s pause (16.76-18.31 inside the file) to master silence 1641.23-1642.82, which puts the file start at 1624.47; the pause after 28:43 runs 1652.19-1653.90, so the new file ends at its midpoint, 1653.05. New file 28.58 s, 48 kHz, no gain change (-17.5 LUFS, -5.0 dBTP, identical to the old file). Transcript now 16 words against the ayah's 16.
