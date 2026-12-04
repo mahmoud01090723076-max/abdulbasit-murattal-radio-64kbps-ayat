@@ -7,3 +7,5 @@ Surahs whose final loudness sits outside the -19.0 LUFS target band, and why. Ta
 Model used for the remaining surahs, derived from 002: level = master level + gain - 0.5; true peak = master true peak - 0.5 + gain.
 
 - **005 Al-Ma'idah** - 128k: -19.8 LUFS, true peak -1.1 dBTP. 64k: -20.3 LUFS, true peak -1.4 dBTP. Peak-bound: the surah started at -20.4 LUFS with a true peak of -1.6 dBTP, so the level needed +1.4 dB to reach -19.0, but that would have put the true peak at about -0.2. The most gain the peak ceiling allows is +1.1, and +1.0 was applied, leaving a small margin rather than sitting exactly on -1.0. Landed 0.8 LU under target. Do not re-cut this surah to chase -19.0.
+
+- **110 An-Nasr** - the live files are a natural-silence cut from the official radio master, not from an mp3quran copy. An earlier report said the radio drops words in this surah; the four live files were transcribed on 4 Dec and all three ayat read complete ("إذا جاء نصر الله والفتح", "ورأيت الناس يدخلون في دين الله أفواجا", "فسبح بحمد ربك واستغفره إنه كان توابا"). Left as is deliberately: no missing words showed up in the bytes. 128k level -19.0 LUFS, true peak -4.9 dBTP.
