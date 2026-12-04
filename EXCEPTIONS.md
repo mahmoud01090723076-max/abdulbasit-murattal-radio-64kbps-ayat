@@ -5,3 +5,5 @@ Surahs whose final loudness sits outside the -19.0 LUFS target band, and why. Ta
 - **002 Al-Baqarah** - 128k: -20.2 LUFS, true peak -1.5 dBTP. 64k: -20.2 LUFS, true peak -1.3 dBTP. This is 1.2 LU under target. Reason: encoding this material costs about 0.5 LU on top of the applied gain at 128k, so the -0.6 dB gain that moved the true peak from -0.4 dBTP to a safe -1.5 dBTP moved the level by 1.1 LU, not 0.6. Left as is deliberately: 0.5 dB of peak margin is worth more than 0.7 LU of level. Do not re-cut this surah to chase -19.0.
 
 Model used for the remaining surahs, derived from 002: level = master level + gain - 0.5; true peak = master true peak - 0.5 + gain.
+
+- **005 Al-Ma'idah** - 128k: -19.8 LUFS, true peak -1.1 dBTP. 64k: -20.3 LUFS, true peak -1.4 dBTP. Peak-bound: the surah started at -20.4 LUFS with a true peak of -1.6 dBTP, so the level needed +1.4 dB to reach -19.0, but that would have put the true peak at about -0.2. The most gain the peak ceiling allows is +1.1, and +1.0 was applied, leaving a small margin rather than sitting exactly on -1.0. Landed 0.8 LU under target. Do not re-cut this surah to chase -19.0.
