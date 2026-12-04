@@ -28,3 +28,15 @@ In these surahs a boundary sits near the start of its pause (about 0.1 s of sile
 ## Joins rebuilt from the master (2026-12-04)
 
 Fifteen files of 007 were re-cut from the master at the pause midpoint after the word-end test showed a misaligned boundary: 007006, 007007, 007020, 007021, 007097, 007098, 007124, 007125, 007129, 007130, 007156, 007157, 007158, 007179, 007180. Three of them had a word of the ayah missing from the mushaf entirely (007021 "وقاسمهما", 007129 "تعملون", 007125 "قالوا"), and 007158 had lost "قل يا أيها الناس". All are restored. 007063|007064 was the only one of the eleven flagged joins that needed nothing.
+
+## Per-part gain, 007 Al-A'raf (2026-12-04)
+
+The master's three parts carry different source levels, so the surah is normalised per master part, not per file and not as a whole. Gains applied on top of the earlier -0.2 dB surah pass, target -19.0 LUFS, 0.5 LU included for the re-encode cost:
+
+| part | ayat | 128k gain | 64k gain |
+| --- | --- | --- | --- |
+| 219 | 1-26 | +0.9 dB | +1.3 dB |
+| 220 | 27-116 | -0.6 dB | -0.2 dB |
+| 221 | 117-206 | +1.5 dB | +1.9 dB |
+
+Measured after the pass: 128k parts -18.9 / -18.9 / -19.0, whole surah -18.9 LUFS at -2.9 dBTP. 64k parts -18.9 / -19.0 / -18.9, whole surah -18.9 LUFS at -1.7 dBTP. No part is peak-bound.
